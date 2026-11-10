@@ -107,6 +107,8 @@ def dijkstra(problem):
                 new_path.Nodes.append(new_node)
                 new_path.LeafNode = new_node
                 new_path.Cost = new_cost
+
+                
                 
                 counter += 1
                 heapq.heappush(queue, (new_cost, counter, new_node, new_path))

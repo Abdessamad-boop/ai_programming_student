@@ -22,7 +22,7 @@ def insertion_sort(sequence):
         while j >= 0 and sequence[j] > key:
             sequence[j + 1] = sequence[j]
             j -= 1
-        sequence[j + 1] = key
+        sequence[j + 1] = key 
     return sequence
 
 

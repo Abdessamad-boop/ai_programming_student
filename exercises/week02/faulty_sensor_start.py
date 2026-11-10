@@ -83,7 +83,7 @@ class FaultTolerantAgent:
                     self.verdachte_sensor = "b"
                     return a
             else:
-                self.verdachte_sensor="a"
+                self.verdachte_sensor="b"
                 return a
 
 

@@ -114,6 +114,7 @@ class FaultTolerantAgent:
             self.previous_value = waarde
             return Nothing()
 
+
         delta = waarde - self.previous_value
         self.previous_value = waarde
 
